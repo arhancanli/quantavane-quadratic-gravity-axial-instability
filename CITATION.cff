@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this paper or the programs, please cite them as below."
+title: "Growing axial modes of the second black hole of quadratic gravity"
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+date-released: 2026-12-24
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/arhancanli/quantavane-quadratic-gravity-axial-instability"
+preferred-citation:
+  type: article
+  status: preprint
+  title: "Growing axial modes of the second black hole of quadratic gravity"
+  authors:
+    - family-names: Canli
+      given-names: Arhan
+      affiliation: Quantavane
+  year: 2026
+  url: "https://github.com/arhancanli/quantavane-quadratic-gravity-axial-instability"
+references:
+  - type: article
+    title: "Polar quasinormal modes and quasibound states of black holes in quadratic gravity"
+    authors:
+      - family-names: Lai
+        given-names: Qi
+      - family-names: Piao
+        given-names: Yun-Song
+      - family-names: Zhang
+        given-names: Jun
+    year: 2026
+    url: "https://arxiv.org/abs/2612.10236"
+  - type: article
+    title: "Gravitational quasinormal modes of black holes in quadratic gravity"
+    authors:
+      - family-names: Antoniou
+        given-names: Georgios
+      - family-names: Gualtieri
+        given-names: Leonardo
+      - family-names: Pani
+        given-names: Paolo
+    year: 2025
+    url: "https://arxiv.org/abs/2412.15037"
+  - type: article
+    title: "Black holes of quadratic gravity at every horizon radius but one, and the absence of particle-like vacuum solutions"
+    authors:
+      - family-names: Canli
+        given-names: Arhan
+        affiliation: Quantavane
+    year: 2026
+    url: "https://github.com/arhancanli/quantavane-quadratic-gravity-black-holes"

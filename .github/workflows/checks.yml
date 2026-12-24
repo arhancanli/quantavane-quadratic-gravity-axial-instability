@@ -1,0 +1,31 @@
+name: Checks
+on:
+  push:
+    paths: ['programs/**', '.github/workflows/checks.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+# run_and_check.sh requires for each program exactly one RESULT line in its whole output, the line "RESULT ALL CHECKS PASSED",
+# and stops if the program ends with an error or if the word FAILED occurs.
+jobs:
+  programs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash -eo pipefail {0}
+        working-directory: programs
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install --quiet sympy==1.13.3
+      - name: lagrangian.py, exact, with controls
+        run: ./run_and_check.sh python3 lagrangian.py
+      - name: identities.py, exact, with controls
+        run: ./run_and_check.sh python3 identities.py
+      - name: modes.c, floating point, with controls
+        run: |
+          cc -O2 -o modes modes.c -lm
+          ./run_and_check.sh ./modes

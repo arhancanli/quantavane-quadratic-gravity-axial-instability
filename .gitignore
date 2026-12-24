@@ -1,0 +1,9 @@
+__pycache__/
+.DS_Store
+*.log
+*.aux
+*.out
+programs/modes
+.claude-flow/
+.swarm/
+ruvector.db
