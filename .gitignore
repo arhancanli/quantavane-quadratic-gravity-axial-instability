@@ -4,6 +4,7 @@ __pycache__/
 *.aux
 *.out
 programs/modes
+programs/fast_modes
 .claude-flow/
 .swarm/
 ruvector.db
