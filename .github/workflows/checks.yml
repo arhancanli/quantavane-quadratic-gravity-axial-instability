@@ -25,7 +25,13 @@ jobs:
         run: ./run_and_check.sh python3 lagrangian.py
       - name: identities.py, exact, with controls
         run: ./run_and_check.sh python3 identities.py
+      - name: every_radius.py, exact, with controls
+        run: ./run_and_check.sh python3 every_radius.py
       - name: modes.c, floating point, with controls
         run: |
           cc -O2 -o modes modes.c -lm
           ./run_and_check.sh ./modes
+      - name: fast_modes.c, floating point, with controls
+        run: |
+          cc -O2 -o fast_modes fast_modes.c -lm
+          ./run_and_check.sh ./fast_modes

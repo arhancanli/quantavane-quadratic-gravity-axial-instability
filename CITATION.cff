@@ -1,19 +1,19 @@
 cff-version: 1.2.0
 message: "If you use this paper or the programs, please cite them as below."
-title: "Growing axial modes of the second black hole of quadratic gravity"
+title: "Growing axial modes of the second black hole of quadratic gravity at every horizon radius"
 authors:
   - family-names: Canli
     given-names: Arhan
     affiliation: Quantavane
     email: arhan@quantavane.com
-date-released: 2026-12-24
-version: "1.0"
+date-released: 2026-12-25
+version: "2.0"
 license: CC-BY-4.0
 repository-code: "https://github.com/arhancanli/quantavane-quadratic-gravity-axial-instability"
 preferred-citation:
   type: article
   status: preprint
-  title: "Growing axial modes of the second black hole of quadratic gravity"
+  title: "Growing axial modes of the second black hole of quadratic gravity at every horizon radius"
   authors:
     - family-names: Canli
       given-names: Arhan
@@ -51,3 +51,14 @@ references:
         affiliation: Quantavane
     year: 2026
     url: "https://github.com/arhancanli/quantavane-quadratic-gravity-black-holes"
+  - type: article
+    title: "Time evolution of black hole perturbations in quadratic gravity"
+    authors:
+      - family-names: Konoplya
+        given-names: R. A.
+      - family-names: Spina
+        given-names: A.
+      - family-names: Zhidenko
+        given-names: A.
+    year: 2025
+    url: "https://arxiv.org/abs/2505.01128"

@@ -1,30 +1,47 @@
-# Growing axial modes of the second black hole of quadratic gravity
+# Growing axial modes of the second black hole of quadratic gravity at every horizon radius
 
-**Arhan Canli** (Quantavane, arhan@quantavane.com). Preprint, 24 December 2026, version 1.0: `paper/main.tex`, `paper/main.pdf`. Not peer reviewed.
+**Arhan Canli** (Quantavane, arhan@quantavane.com). Preprint, 25 December 2026, version 2.0: `paper/main.tex`, `paper/main.pdf`. Not peer reviewed.
 
 ## The question
-Quadratic gravity adds terms quadratic in the curvature to general relativity. The theory contains the massless graviton and a second spin-2 field of mass m. Besides the Schwarzschild black holes it has other static, spherically symmetric black holes, on which the Ricci tensor is not zero. For each horizon radius r_h with m·r_h ≠ p\* = 0.876160… there is such a "second" black hole. Do small non-spherical perturbations of it grow?
+Quadratic gravity adds terms quadratic in the curvature to general relativity. The theory contains the massless graviton and a second spin-2 field of mass m. Besides the Schwarzschild black holes it has other static, spherically symmetric black holes, on which the Ricci tensor is not zero. For each horizon radius r_h with m·r_h ≠ p\* = 0.876160… there is such a "second" black hole, and for m·r_h ≥ 0.3 exactly one. Do small non-spherical perturbations of it grow?
+
+**Answer of the paper:** yes, at every radius. Each of these black holes has an exponentially growing axial mode (for m·r_h < 0.3 this is proved for the holes that satisfy three conditions; the known ones do).
+
+## Correction of version 1.0
+Version 1.0 said that the growth is slow. That is true for the levels in its table, which are far from the hole, but not in general. In floating point, at m·r_h = 1.1, a mode with ℓ = 2 grows by a factor e in 95 r_h/c and a mode with ℓ = 1 in 4 r_h/c. Section 1.6 of the paper lists all changes. Theorems A to D are unchanged.
 
 ## In words
-The two fields have energies of opposite sign: if gravitons count as positive, waves of the massive field have negative energy. A black hole of positive mass binds the massive field, as a nucleus binds an electron. On a Schwarzschild black hole the two fields do not influence each other at linear order. On the second black hole the Ricci tensor couples them, and in general the bound wave sends gravitons to infinity. These carry positive energy away, so the negative energy of the bound wave becomes more negative: the wave grows. The horizon competes with this. For large angular momentum ℓ the centrifugal barrier keeps the wave away from the horizon much better than from the region where it radiates, and the growth wins.
+There are two mechanisms.
+
+**Bound waves that radiate.** The two fields have energies of opposite sign: if gravitons count as positive, waves of the massive field have negative energy. A black hole of positive mass binds the massive field, as a nucleus binds an electron. On a Schwarzschild black hole the two fields do not influence each other at linear order. On the second black hole the Ricci tensor couples them, and in general the bound wave sends gravitons to infinity. These carry positive energy away, so the negative energy of the bound wave becomes more negative: the wave grows. The horizon competes with this. For large angular momentum ℓ the centrifugal barrier keeps the wave away from the horizon much better than from the region where it radiates, and the growth wins.
+
+**The dipole.** For ℓ = 1 general relativity has only the slow rotation of the black hole. The massive field has a wave. On Schwarzschild it cannot grow, at any radius. On the second black hole with m·r_h > p\* the Ricci tensor near the horizon has the sign that binds this wave, and if it is strong enough, the wave grows with a real rate. The horizon turns relative to infinity faster and faster, while the total angular momentum is exactly zero.
+
+For m·r_h < p\* and just above p\* it is the radiation that makes waves grow. For large radii, where the mass of the hole is negative, it is the dipole. In between both are at work.
 
 ## What was known before
 - **Q. Lai, Y.-S. Piao, J. Zhang** ([2612.10236](https://arxiv.org/abs/2612.10236), December 2026) found growing *polar* modes with ℓ = 2 of the second black hole numerically, and explained them by this energy balance (their Section V.B, eq. (92)). **The mechanism is theirs.**
-- **G. Antoniou, L. Gualtieri, P. Pani** ([2412.15037](https://arxiv.org/abs/2412.15037)) computed axial *quasinormal* modes of both families, found no growing one, and saw in this strong numerical evidence for stability under axial perturbations. They name the quasi-bound states as solutions that their work does not treat. The growing modes of this paper are quasi-bound states, so no number is in conflict; the conclusion on stability does not extend to them.
-- **R. A. Konoplya, A. Spina, A. Zhidenko** ([2505.01128](https://arxiv.org/abs/2505.01128)) followed perturbations in time. For the second family they show ℓ = 2 at m·r_h = 1. There the axial levels that we computed decay, too.
+- **G. Antoniou, L. Gualtieri, P. Pani** ([2412.15037](https://arxiv.org/abs/2412.15037)) computed axial *quasinormal* modes with ℓ = 2 of both families, found no growing one, and saw in this strong numerical evidence for stability under axial perturbations. They name the quasi-bound states and the dipole as solutions that their work does not treat. The growing modes of this paper are of these two kinds, so no number is in conflict; the conclusion on stability does not extend to them.
+- **R. A. Konoplya, A. Spina, A. Zhidenko** ([2505.01128](https://arxiv.org/abs/2505.01128)) followed perturbations in time; so does the thesis of **A. Spina** ([2610.31536](https://arxiv.org/abs/2610.31536)). For the second family they show ℓ = 2 at m·r_h = 1. There the axial levels that we computed decay, too. They also write that stability was confirmed within the range of radii where ℓ = 0 is stable (up to m·r_h = 1.14). This disagrees with our numbers for ℓ = 2 from m·r_h = 1.072 on. The radii that they computed for ℓ = 2 are not listed. The evolution that they show lasts 1000 r_h/c; close to 1.072 an evolution of this length can miss the growth, at 1.1 it should show it. We do not know where the difference comes from.
 - **A. Held, J. Zhang** ([2209.01867](https://arxiv.org/abs/2209.01867)): spherical modes of both families. **R. Brito, V. Cardoso, P. Pani** ([1304.6725](https://arxiv.org/abs/1304.6725)): massive spin-2 waves on Schwarzschild; our equations for the massive field are theirs.
 - The black holes themselves: H. Lü, A. Perkins, C. N. Pope, K. S. Stelle ([1502.01028](https://arxiv.org/abs/1502.01028)); existence for every radius and the properties used here: [quantavane-quadratic-gravity-black-holes](https://github.com/arhancanli/quantavane-quadratic-gravity-black-holes), version 2.2.
 
 ## What the paper proves
 Mode means: a solution of the linearised equations proportional to e^(-iωt), smooth at the future horizon and tending to zero at infinity.
-1. **Theorem B.** Let the area radius increase outwards, let the Ricci tensor be nonzero and decay like e^(-mr), and let the mass M be positive. Then for every sufficiently large ℓ there are infinitely many growing axial modes of degree ℓ, with frequencies that tend to m. The hypotheses are proved for the black holes of version 2.2 with m·r_h < p\*, and for those with m·r_h > p\* close to p\*. For larger radii M > 0 is an assumption; numerically it holds up to m·r_h = 1.143.
+1. **Theorem B.** Let the area radius increase outwards, let the Ricci tensor be nonzero and decay like e^(-mr), and let the mass M be positive. Then for every sufficiently large ℓ there are infinitely many growing axial modes of degree ℓ, with frequencies that tend to m. The hypotheses are proved for the black holes of version 2.2 of [the paper on their existence](https://github.com/arhancanli/quantavane-quadratic-gravity-black-holes) with m·r_h < p\*, and for those with m·r_h > p\* close to p\*. Numerically M > 0 holds up to m·r_h = 1.143.
 2. **Theorem A.** For each fixed ℓ ≥ 2 there is no growing axial mode if m·r_h is close enough to p\*.
 3. **Theorem C.** For ℓ = 1 there is no growing axial mode if m·r_h < p\*, or close to p\*.
 4. **Theorem D.** No static axial perturbation that is regular at the horizon and decays, under a condition that holds for all ℓ ≥ 2 if m·r_h < p\* and close to p\*, and for all large ℓ on every hole.
 
-The proofs use a computer only for algebraic identities (exact computer algebra, `identities.py` and `lagrangian.py`), and close to p\* they quote a computer-assisted description of the black holes (Theorems 21 and 25 of version 2.2).
+5. **Theorem E** (added in 2.0). Every second black hole has a growing axial mode: for m·r_h < p\* those of Theorem B; for m·r_h > p\* the mass is positive and Theorem B applies, or there is a growing mode with ℓ = 1 and a real rate, or both. The latter exists for m·r_h ≥ 1.265. For m·r_h ≥ 4.8 its rate is at least a third of the surface gravity.
+6. **Corollary** (added in 2.0). For m·r_h ≥ 0.3 a static, spherically symmetric, asymptotically flat black hole of the theory has no growing mode if and only if it is Schwarzschild with m·r_h ≥ p\*.
+7. **Theorem F** (added in 2.0). For the second black holes with m·r_h > p\*: r_h f'(r_h) > m²r_h², and a condition on r_h f'(r_h) and m·r_h under which the mass is positive.
+
+What the computer does: algebraic identities and values of rational functions (exact arithmetic). Computer-assisted theorems of version 2.2 are quoted in three places: that there is only one second black hole for m·r_h ≥ 0.3 (Theorem 25), hence in the Corollary, and the description of the holes close to p\* (Theorems 21 and 25).
 
 ## Numbers (floating point, no error bounds)
+Slow modes, far from the hole:
+
 | m·r_h | ℓ | ω/m | time for a factor e, in r_h/c |
 |---|---|---|---|
 | 1.1 | 2 | 0.99890 + 2.63e-6 i | 3.5e5 |
@@ -37,22 +54,39 @@ The proofs use a computer only for algebraic identities (exact computer algebra,
 
 Each row is one level (the lowest of its series), not a statement on all levels with this m·r_h and ℓ.
 
+Fast modes, near the hole:
+
+| m·r_h | ℓ | ω/m | time for a factor e, in r_h/c |
+|---|---|---|---|
+| 1.0 | 1 | 0.0464 i | 21.5 |
+| 1.1 | 1 | 0.2264 i | 4.0 |
+| 1.5 | 1 | 0.7844 i | 0.85 |
+| 2 | 1 | 1.3529 i | 0.37 |
+| 10 | 1 | 8.6504 i | 0.012 |
+| 1.05 | 2 | 0.98152 - 0.00786 i | decays |
+| 1.1 | 2 | 0.98378 + 0.00961 i | 95 |
+| 1.2 | 2 | 0.98837 + 0.03836 i | 22 |
+
+The mode with ℓ = 1 begins at m·r_h = 0.977, the one with ℓ = 2 begins to grow at 1.072.
+
 ## What it does not prove
-- Nothing about growing modes with ℓ ≥ 2 if the mass is zero or negative, about polar modes, or about axial modes with ℓ = 1 far above p\*.
-- The smallest ℓ from which Theorem B holds is not computed, and no lower bound of a rate is given.
+- Nothing about growing modes with ℓ ≥ 2 if the mass is zero or negative, and nothing about polar modes. The fast mode with ℓ = 2 is numerical.
+- The smallest ℓ from which Theorem B holds is not computed. A lower bound of a rate is given only for ℓ = 1 and m·r_h ≥ 4.8.
 - "Growing" is a statement about the classical linearised equations. Nothing is said about general initial data, the end state or the non-linear evolution.
-- The massive field is a ghost. If the quadratic terms are only the beginning of a longer series, black holes with m·r_h of order one are outside its range, and nothing follows here for black holes in nature.
+- The massive field is a ghost. If the quadratic terms are only the beginning of a longer series, the second black holes are outside its range at every radius, because the curvature at their horizon is of the order m² or larger. So nothing follows here for black holes in nature.
 
 ## Programs
 Each program ends with one line `RESULT ALL CHECKS PASSED`, or with `RESULT CHECKS FAILED` and exit code 1. A control is a changed formula or case that has to be rejected.
 - `programs/lagrangian.py` (exact, sympy): the Lagrangian (2) of the axial perturbations from the curvature tensor of the four-dimensional metric, for ℓ = 1, 2, 3 and arbitrary background functions, and the field equations (3).
 - `programs/identities.py` (exact, sympy): the conserved current, the splitting into the two fields, the source by which they are coupled, Green's formula, the integral ℓ!/2, and other formulas.
-- `programs/modes.c` (floating point): the table above, the balance of emission and horizon, and Schwarzschild as a control. Compile with `cc -O2 -o modes modes.c -lm`.
+- `programs/every_radius.py` (exact, sympy): the formulas and rational numbers in the proofs of Theorems E and F (Section 8).
+- `programs/modes.c` (floating point): the table of slow modes, the balance of emission and horizon, the fast mode with ℓ = 2, and Schwarzschild as a control. Compile with `cc -O2 -o modes modes.c -lm`.
+- `programs/fast_modes.c` (floating point): the modes with ℓ = 1, and the fast mode with ℓ = 2 with other equations and another matching than `modes.c`. Compile with `cc -O2 -o fast_modes fast_modes.c -lm`.
 
 They check formulas and numbers. The estimates in the proofs are not checked by a program.
 
 ## Search for earlier work
-What was searched on 24 December 2026, and what was not, is said at the end of Section 1.4 of the paper. The search was not complete. No statement on priority is made.
+What was searched on 24 and 25 December 2026, and what was not, is said at the end of Section 1.4 of the paper. The search was not complete. No statement on priority is made.
 
 ## Status
 Not peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant. AI tools were used for assistance in all parts of this work: finding and writing the proofs, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content.

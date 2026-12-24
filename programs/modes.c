@@ -80,10 +80,11 @@ static C match(C o, double *out) {
   C p[2][6] = {{1, -ka, 0, 0, 0, 0}, {0, 0, 0, 0, 1, -ka}}; int G = 4000; double x = R, W0 = 0; for (int i = 0; i <= G; i++) { double x1 = R*pow(r/R, (double)i/G); if (i) for (int m = 0; m < 2; m++) go(outer, x, x1, p[m], 6, 0.01);
     C U[6]; for (int j = 0; j < 6; j++) U[j] = v[4]*p[0][j]/na[4] + v[5]*p[1][j]/na[5]; double W1 = weight(x1, U)/(1-2*M/x1); if (i) N += 0.5*(W0+W1)*(x-x1); W0 = W1; x = x1; }
   out[0] = n*pow(cabs(v[3])/na[3], 2)/(2*N); out[1] = -H/(2*N); return D; }
+static C first = 0;                                                                 /* starting value of w; 0: the hydrogen-like level given by start */
 static C mode(double p, int L, double start, double lo, double hi, double hs, double *bal) {
   rh = p; l = L; J = l*(l+1.); n = l*(l+1) - 2; RM = 13; HS = hs; int s = side(lo); for (int i = 0; i < 60; i++) { double m = (lo+hi)/2; if (side(m) == s) lo = m; else hi = m; } d = (lo+hi)/2;
   double S[NV], Q, B, f; waves = 0; horizon(Z0, S); while (S[0] < RM) step_inner(S); ricci(S, &Q, &B, &f, &scale); M = S[0]*(1-f)/2;
-  C o0 = sqrt(1 - M*M/(start*start)), o1 = o0*(1-1e-5) + 1e-7*I, f0 = match(o0, 0), f1 = match(o1, 0); int it = 0;
+  C o0 = first != 0 ? first : sqrt(1 - M*M/(start*start)), o1 = o0*(1-1e-5) + 1e-7*I, f0 = match(o0, 0), f1 = match(o1, 0); int it = 0;
   for (; it < 60 && cabs(o1-o0) > 1e-13; it++) { C o2 = o1 - f1*(o1-o0)/(f1-f0); o0 = o1; f0 = f1; o1 = o2; f1 = match(o1, 0); } if (cabs(o1-o0) > 1e-10) { printf("NOT OK  no convergence for p = %g, l = %d\n", p, l); fails++; }
   match(o1, bal); return o1; }
 static void ok(const char *s, int v) { printf("%s%s\n", v ? "OK      " : "NOT OK  ", s); if (!v) fails++; }
@@ -98,6 +99,10 @@ int main(void) {
   ok("real parts to 1e-5 and imaginary parts to 2 % as in the table", eq); ok("balance: emission + horizon = Im w, within 2 % (5 % in the rows 1, 7)", bl);
   ok("the growing part of the background at r = 13 is below 5 % of calQ", gr); ok("smaller steps (factor 0.7) change w by less than 1e-6 and Im w by less than 0.5 % (rows 1 to 6)", st);
   ok("control: the balance with the sign of the emission changed is rejected in every row", sg);
+  struct { double p, re, im; } F[] = { {1.02, 0.98368, -0.02044}, {1.05, 0.98152, -0.00786}, {1.07, 0.98198, -0.00067}, {1.075, 0.98223, 0.00107}, {1.1, 0.98378, 0.00961}, {1.2, 0.98837, 0.03836} }; int fa = 1;
+  puts("  l = 2, another mode, which grows from p = 1.072 on (the balance does not apply to it, because it is not far from the hole)");
+  for (int i = 0; i < 6; i++) { first = F[i].re + F[i].im*I + 1e-4; C o = mode(F[i].p, 2, 0, 1e-3, 2, 1, b); fa &= cabs(o - (F[i].re + F[i].im*I)) < 2e-5; printf("  %.3f  2  %+.4f  %.6f %+.6f i\n", F[i].p, M, creal(o), cimag(o)); fflush(stdout); } first = 0;
+  ok("this mode agrees with the table up to 2e-5 (and with fast_modes.c)", fa);
   int dm = 1; for (int N = 2; N < 5; N++) { C o2 = mode(1.0, 2, N, 1e-3, 2, 1, b); dm &= cimag(o2) < -1e-4; printf("  p = 1.0, l = 2, start at level %d: w = %.5f %+.2e i\n", N, creal(o2), cimag(o2)); }
   ok("p = 1.0, l = 2: these three levels decay", dm);
   C o = mode(0.8, 3, 2.85, -1e-3, 1e-3, 1, b);                                       /* the root of the bisection next to d = 0 */
