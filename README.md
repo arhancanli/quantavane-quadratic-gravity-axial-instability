@@ -1,11 +1,14 @@
 # Growing axial modes of the second black hole of quadratic gravity at every horizon radius
 
-**Arhan Canli** (Quantavane, arhan@quantavane.com). Preprint, 25 December 2026, version 2.1: `paper/main.tex`, `paper/main.pdf`. Not peer reviewed.
+**Arhan Canli** (Quantavane, arhan@quantavane.com). Preprint, 25 December 2026, version 2.2: `paper/main.tex`, `paper/main.pdf`. Not peer reviewed.
 
 ## The question
 Quadratic gravity adds terms quadratic in the curvature to general relativity. The theory contains the massless graviton and a second spin-2 field of mass m. Besides the Schwarzschild black holes it has other static, spherically symmetric black holes, on which the Ricci tensor is not zero. For each horizon radius r_h with m·r_h ≠ p\* = 0.876160… there is exactly one such "second" black hole, and for m·r_h = p\* there is none. (That there is one is proved by hand, that there is no other one with computer assistance; both proofs are in [another paper](https://github.com/arhancanli/quantavane-quadratic-gravity-black-holes), version 3.0.) Do small non-spherical perturbations of it grow?
 
 **Answer of the paper:** yes, at every radius. Each of these black holes has an exponentially growing axial mode. Together with the theorem on the modes of Schwarzschild in the paper on the black holes this gives: a static, spherically symmetric, asymptotically flat black hole of the theory has no growing mode if and only if it is Schwarzschild with m·r_h ≥ p\*.
+
+## Changes in version 2.2
+The paper now says what the paper of S. N. Sajadi and S. H. Hendi on slow rotation contains (before, only its title was known to us), and it quotes [our paper on rotating black holes of this theory](https://github.com/arhancanli/quantavane-rotating-black-holes-quadratic-gravity), version 1.0. There it is proved, with the computer-assisted theorems on the static holes, that at least one radius with p\* < m·r_h < 1.205 exists at which a growing mode with ℓ = 1 appears: it is present just above and absent just below. At this radius the horizon can rotate, to first order, without any angular momentum. That there is only one such radius is not proved; numerically it is m·r_h = 0.977. All statements, proofs, tables, programs and numbers of this paper are unchanged.
 
 ## Changes in version 2.1
 Version 2.0 assumed three properties of the black hole for m·r_h < 0.3 in Theorem E (the area radius increases outwards, the Ricci tensor decays like e^(-mr) up to a power of r, the mass is positive), and m·r_h ≥ 0.3 in the Corollary. Version 3.0 of the paper on the black holes proves that there is exactly one second black hole at every radius with m·r_h ≠ p\*. It is the one whose existence was proved there before, and for m·r_h < p\* it has the three properties. So Theorem E and the Corollary now hold at every radius without these assumptions. The other theorems, the tables, the programs and all numbers of statements are unchanged.
@@ -28,6 +31,7 @@ For m·r_h < p\* and just above p\* it is the radiation that makes waves grow. F
 - **R. A. Konoplya, A. Spina, A. Zhidenko** ([2505.01128](https://arxiv.org/abs/2505.01128)) followed perturbations in time; so does the thesis of **A. Spina** ([2610.31536](https://arxiv.org/abs/2610.31536)). For the second family they show ℓ = 2 at m·r_h = 1. There the axial levels that we computed decay, too. They also write that stability was confirmed within the range of radii where ℓ = 0 is stable (up to m·r_h = 1.14). This disagrees with our numbers for ℓ = 2 from m·r_h = 1.072 on. The radii that they computed for ℓ = 2 are not listed. The evolution that they show lasts 1000 r_h/c; close to 1.072 an evolution of this length can miss the growth, at 1.1 it should show it. We do not know where the difference comes from.
 - **A. Held, J. Zhang** ([2209.01867](https://arxiv.org/abs/2209.01867)): spherical modes of both families. **R. Brito, V. Cardoso, P. Pani** ([1304.6725](https://arxiv.org/abs/1304.6725)): massive spin-2 waves on Schwarzschild; our equations for the massive field are theirs.
 - **Y. Huang, D.-J. Liu, H. Zhang** ([2212.13357](https://arxiv.org/abs/2212.13357), JHEP 2023) report a further branch of black holes **numerically**, their solutions II. It is not treated here. According to our own **numerical** calculation the second derivative of f jumps at the light ring of these solutions (computed for m·r_h between 0.32 and 4), except at one radius near m·r_h = 0.67, where their branch crosses the known one. So, apart from this radius, they are not smooth vacuum solutions. The calculation is described in Section 1.3 of version 3.0 of the paper on the black holes.
+- **S. N. Sajadi, S. H. Hendi** (Nucl. Phys. B 987 (2023) 116070) constructed an approximate slowly rotating solution of the theory, to first order in the rotation, with a series at the horizon and one at infinity joined by a continued fraction, and discussed mass, temperature, entropy, the photon sphere and the shadow, with an estimate of quasinormal frequencies from the last two. Growing modes of the massive field are not their subject.
 - The black holes themselves: H. Lü, A. Perkins, C. N. Pope, K. S. Stelle ([1502.01028](https://arxiv.org/abs/1502.01028)); existence and uniqueness for every radius and the properties used here: [quantavane-quadratic-gravity-black-holes](https://github.com/arhancanli/quantavane-quadratic-gravity-black-holes), version 3.0.
 
 ## What the paper proves
@@ -74,7 +78,7 @@ Fast modes, near the hole:
 | 1.1 | 2 | 0.98378 + 0.00961 i | 95 |
 | 1.2 | 2 | 0.98837 + 0.03836 i | 22 |
 
-The mode with ℓ = 1 begins at m·r_h = 0.977, the one with ℓ = 2 begins to grow at 1.072.
+The mode with ℓ = 1 begins at m·r_h = 0.977 (numerically; that there is at least one radius between p\* and 1.205 at which it begins is proved in the paper on rotating black holes named above), the one with ℓ = 2 begins to grow at 1.072.
 
 ## What it does not prove
 - Nothing about growing modes with ℓ ≥ 2 if the mass is zero or negative, and nothing about polar modes. The fast mode with ℓ = 2 is numerical.

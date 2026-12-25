@@ -7,7 +7,7 @@ authors:
     affiliation: Quantavane
     email: arhan@quantavane.com
 date-released: 2026-12-25
-version: "2.1"
+version: "2.2"
 license: CC-BY-4.0
 repository-code: "https://github.com/arhancanli/quantavane-quadratic-gravity-axial-instability"
 preferred-citation:
@@ -63,3 +63,23 @@ references:
         given-names: A.
     year: 2025
     url: "https://arxiv.org/abs/2505.01128"
+  - type: article
+    title: "Slowly rotating solution of quadratic gravity: an analytical approximation method"
+    authors:
+      - family-names: Sajadi
+        given-names: S. N.
+      - family-names: Hendi
+        given-names: S. H.
+    year: 2023
+    journal: "Nuclear Physics B"
+    volume: "987"
+    start: "116070"
+  - type: article
+    title: "Rotating black holes in quadratic gravity: the first order in the rotation, and holes that are not Kerr"
+    authors:
+      - family-names: Canli
+        given-names: Arhan
+        affiliation: Quantavane
+    year: 2026
+    version: "1.0"
+    url: "https://github.com/arhancanli/quantavane-rotating-black-holes-quadratic-gravity"
