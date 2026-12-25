@@ -1,14 +1,17 @@
 # Growing axial modes of the second black hole of quadratic gravity at every horizon radius
 
-**Arhan Canli** (Quantavane, arhan@quantavane.com). Preprint, 25 December 2026, version 2.0: `paper/main.tex`, `paper/main.pdf`. Not peer reviewed.
+**Arhan Canli** (Quantavane, arhan@quantavane.com). Preprint, 25 December 2026, version 2.1: `paper/main.tex`, `paper/main.pdf`. Not peer reviewed.
 
 ## The question
-Quadratic gravity adds terms quadratic in the curvature to general relativity. The theory contains the massless graviton and a second spin-2 field of mass m. Besides the Schwarzschild black holes it has other static, spherically symmetric black holes, on which the Ricci tensor is not zero. For each horizon radius r_h with m·r_h ≠ p\* = 0.876160… there is such a "second" black hole, and for m·r_h ≥ 0.3 exactly one. Do small non-spherical perturbations of it grow?
+Quadratic gravity adds terms quadratic in the curvature to general relativity. The theory contains the massless graviton and a second spin-2 field of mass m. Besides the Schwarzschild black holes it has other static, spherically symmetric black holes, on which the Ricci tensor is not zero. For each horizon radius r_h with m·r_h ≠ p\* = 0.876160… there is exactly one such "second" black hole, and for m·r_h = p\* there is none. (That there is one is proved by hand, that there is no other one with computer assistance; both proofs are in [another paper](https://github.com/arhancanli/quantavane-quadratic-gravity-black-holes), version 3.0.) Do small non-spherical perturbations of it grow?
 
-**Answer of the paper:** yes, at every radius. Each of these black holes has an exponentially growing axial mode (for m·r_h < 0.3 this is proved for the holes that satisfy three conditions; the known ones do).
+**Answer of the paper:** yes, at every radius. Each of these black holes has an exponentially growing axial mode. Together with the theorem on the modes of Schwarzschild in the paper on the black holes this gives: a static, spherically symmetric, asymptotically flat black hole of the theory has no growing mode if and only if it is Schwarzschild with m·r_h ≥ p\*.
+
+## Changes in version 2.1
+Version 2.0 assumed three properties of the black hole for m·r_h < 0.3 in Theorem E (the area radius increases outwards, the Ricci tensor decays like e^(-mr) up to a power of r, the mass is positive), and m·r_h ≥ 0.3 in the Corollary. Version 3.0 of the paper on the black holes proves that there is exactly one second black hole at every radius with m·r_h ≠ p\*. It is the one whose existence was proved there before, and for m·r_h < p\* it has the three properties. So Theorem E and the Corollary now hold at every radius without these assumptions. The other theorems, the tables, the programs and all numbers of statements are unchanged.
 
 ## Correction of version 1.0
-Version 1.0 said that the growth is slow. That is true for the levels in its table, which are far from the hole, but not in general. In floating point, at m·r_h = 1.1, a mode with ℓ = 2 grows by a factor e in 95 r_h/c and a mode with ℓ = 1 in 4 r_h/c. Section 1.6 of the paper lists all changes. Theorems A to D are unchanged.
+Version 1.0 said that the growth is slow. That is true for the levels in its table, which are far from the hole, but not in general. In floating point, at m·r_h = 1.1, a mode with ℓ = 2 grows by a factor e in 95 r_h/c and a mode with ℓ = 1 in 4 r_h/c. It was corrected in version 2.0. Section 1.6 of the paper lists all changes. Theorems A to D are unchanged.
 
 ## In words
 There are two mechanisms.
@@ -24,20 +27,24 @@ For m·r_h < p\* and just above p\* it is the radiation that makes waves grow. F
 - **G. Antoniou, L. Gualtieri, P. Pani** ([2412.15037](https://arxiv.org/abs/2412.15037)) computed axial *quasinormal* modes with ℓ = 2 of both families, found no growing one, and saw in this strong numerical evidence for stability under axial perturbations. They name the quasi-bound states and the dipole as solutions that their work does not treat. The growing modes of this paper are of these two kinds, so no number is in conflict; the conclusion on stability does not extend to them.
 - **R. A. Konoplya, A. Spina, A. Zhidenko** ([2505.01128](https://arxiv.org/abs/2505.01128)) followed perturbations in time; so does the thesis of **A. Spina** ([2610.31536](https://arxiv.org/abs/2610.31536)). For the second family they show ℓ = 2 at m·r_h = 1. There the axial levels that we computed decay, too. They also write that stability was confirmed within the range of radii where ℓ = 0 is stable (up to m·r_h = 1.14). This disagrees with our numbers for ℓ = 2 from m·r_h = 1.072 on. The radii that they computed for ℓ = 2 are not listed. The evolution that they show lasts 1000 r_h/c; close to 1.072 an evolution of this length can miss the growth, at 1.1 it should show it. We do not know where the difference comes from.
 - **A. Held, J. Zhang** ([2209.01867](https://arxiv.org/abs/2209.01867)): spherical modes of both families. **R. Brito, V. Cardoso, P. Pani** ([1304.6725](https://arxiv.org/abs/1304.6725)): massive spin-2 waves on Schwarzschild; our equations for the massive field are theirs.
-- The black holes themselves: H. Lü, A. Perkins, C. N. Pope, K. S. Stelle ([1502.01028](https://arxiv.org/abs/1502.01028)); existence for every radius and the properties used here: [quantavane-quadratic-gravity-black-holes](https://github.com/arhancanli/quantavane-quadratic-gravity-black-holes), version 2.2.
+- **Y. Huang, D.-J. Liu, H. Zhang** ([2212.13357](https://arxiv.org/abs/2212.13357), JHEP 2023) report a further branch of black holes **numerically**, their solutions II. It is not treated here. According to our own **numerical** calculation the second derivative of f jumps at the light ring of these solutions (computed for m·r_h between 0.32 and 4), except at one radius near m·r_h = 0.67, where their branch crosses the known one. So, apart from this radius, they are not smooth vacuum solutions. The calculation is described in Section 1.3 of version 3.0 of the paper on the black holes.
+- The black holes themselves: H. Lü, A. Perkins, C. N. Pope, K. S. Stelle ([1502.01028](https://arxiv.org/abs/1502.01028)); existence and uniqueness for every radius and the properties used here: [quantavane-quadratic-gravity-black-holes](https://github.com/arhancanli/quantavane-quadratic-gravity-black-holes), version 3.0.
 
 ## What the paper proves
 Mode means: a solution of the linearised equations proportional to e^(-iωt), smooth at the future horizon and tending to zero at infinity.
-1. **Theorem B.** Let the area radius increase outwards, let the Ricci tensor be nonzero and decay like e^(-mr), and let the mass M be positive. Then for every sufficiently large ℓ there are infinitely many growing axial modes of degree ℓ, with frequencies that tend to m. The hypotheses are proved for the black holes of version 2.2 of [the paper on their existence](https://github.com/arhancanli/quantavane-quadratic-gravity-black-holes) with m·r_h < p\*, and for those with m·r_h > p\* close to p\*. Numerically M > 0 holds up to m·r_h = 1.143.
+1. **Theorem B.** Let the area radius increase outwards, let the Ricci tensor be nonzero and decay like e^(-mr), and let the mass M be positive. Then for every sufficiently large ℓ there are infinitely many growing axial modes of degree ℓ, with frequencies that tend to m. The hypotheses are proved in version 3.0 of [the paper on the black holes](https://github.com/arhancanli/quantavane-quadratic-gravity-black-holes) for the second black hole at every radius with m·r_h < p\*, and for those with m·r_h > p\* close to p\*. Numerically M > 0 holds up to m·r_h = 1.143.
 2. **Theorem A.** For each fixed ℓ ≥ 2 there is no growing axial mode if m·r_h is close enough to p\*.
 3. **Theorem C.** For ℓ = 1 there is no growing axial mode if m·r_h < p\*, or close to p\*.
 4. **Theorem D.** No static axial perturbation that is regular at the horizon and decays, under a condition that holds for all ℓ ≥ 2 if m·r_h < p\* and close to p\*, and for all large ℓ on every hole.
 
-5. **Theorem E** (added in 2.0). Every second black hole has a growing axial mode: for m·r_h < p\* those of Theorem B; for m·r_h > p\* the mass is positive and Theorem B applies, or there is a growing mode with ℓ = 1 and a real rate, or both. The latter exists for m·r_h ≥ 1.265. For m·r_h ≥ 4.8 its rate is at least a third of the surface gravity.
-6. **Corollary** (added in 2.0). For m·r_h ≥ 0.3 a static, spherically symmetric, asymptotically flat black hole of the theory has no growing mode if and only if it is Schwarzschild with m·r_h ≥ p\*.
+5. **Theorem E** (added in 2.0; for every radius without further assumptions since 2.1). Every static, spherically symmetric, asymptotically flat black hole of the theory with nonzero Ricci tensor has a growing axial mode: for m·r_h < p\* those of Theorem B; for m·r_h > p\* the mass is positive and Theorem B applies, or there is a growing mode with ℓ = 1 and a real rate, or both. The latter exists for m·r_h ≥ 1.265. For m·r_h ≥ 4.8 its rate is at least a third of the surface gravity.
+6. **Corollary** (added in 2.0; for every radius since 2.1). A static, spherically symmetric, asymptotically flat black hole of the theory has no growing mode if and only if it is Schwarzschild with m·r_h ≥ p\*.
 7. **Theorem F** (added in 2.0). For the second black holes with m·r_h > p\*: r_h f'(r_h) > m²r_h², and a condition on r_h f'(r_h) and m·r_h under which the mass is positive.
 
-What the computer does: algebraic identities and values of rational functions (exact arithmetic). Computer-assisted theorems of version 2.2 are quoted in three places: that there is only one second black hole for m·r_h ≥ 0.3 (Theorem 25), hence in the Corollary, and the description of the holes close to p\* (Theorems 21 and 25).
+What the computer does in this paper: algebraic identities and values of rational functions (exact arithmetic). Computer-assisted theorems of the paper on the black holes, version 3.0, are quoted in three places:
+- *There is only one second black hole* (Theorem 25 for m·r_h ≥ 0.3, Theorem 36 for 0.2 ≤ m·r_h ≤ 0.3, Theorem 39 for m·r_h ≤ 0.2). Theorem E for an arbitrary black hole uses this. For the hole of Theorem 2 there, which exists at every radius, Theorem E needs no computer-assisted theorem and no uniqueness. For m²r_h² ≤ 16/27, in particular for m·r_h ≤ 0.769, the paper also gives an argument for every hole that uses only statements proved by hand.
+- *There is none at m·r_h = p\** (Theorem 25), and uniqueness as above, in the Corollary.
+- *The description of the holes close to p\** (Theorems 21 and 25), in what is said about radii close to p\*.
 
 ## Numbers (floating point, no error bounds)
 Slow modes, far from the hole:
@@ -72,6 +79,7 @@ The mode with ℓ = 1 begins at m·r_h = 0.977, the one with ℓ = 2 begins to g
 ## What it does not prove
 - Nothing about growing modes with ℓ ≥ 2 if the mass is zero or negative, and nothing about polar modes. The fast mode with ℓ = 2 is numerical.
 - The smallest ℓ from which Theorem B holds is not computed. A lower bound of a rate is given only for ℓ = 1 and m·r_h ≥ 4.8.
+- Uniqueness of the second black hole is not proved here. It is quoted from the paper on the black holes, which has not been peer reviewed either. Its programs work with rigorous error bounds; for m·r_h ≤ 0.2 each list of inequalities was checked by one program only.
 - "Growing" is a statement about the classical linearised equations. Nothing is said about general initial data, the end state or the non-linear evolution.
 - The massive field is a ghost. If the quadratic terms are only the beginning of a longer series, the second black holes are outside its range at every radius, because the curvature at their horizon is of the order m² or larger. So nothing follows here for black holes in nature.
 

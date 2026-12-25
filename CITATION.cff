@@ -7,7 +7,7 @@ authors:
     affiliation: Quantavane
     email: arhan@quantavane.com
 date-released: 2026-12-25
-version: "2.0"
+version: "2.1"
 license: CC-BY-4.0
 repository-code: "https://github.com/arhancanli/quantavane-quadratic-gravity-axial-instability"
 preferred-citation:
@@ -50,6 +50,7 @@ references:
         given-names: Arhan
         affiliation: Quantavane
     year: 2026
+    version: "3.0"
     url: "https://github.com/arhancanli/quantavane-quadratic-gravity-black-holes"
   - type: article
     title: "Time evolution of black hole perturbations in quadratic gravity"
